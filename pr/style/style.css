@@ -1,0 +1,83 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter_18pt-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter_18pt-Light.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    background: #fafafa;
+    margin: 0;
+    padding: 10px;
+
+}
+
+nav {
+    margin-bottom: 15px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+form, .conteiner {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #654321;
+    width: 100%;
+    max-width: 360px;
+    box-sizing: border-box;
+}
+
+input, select, button, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 0 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+
+@media(max-width: 390px){
+
+    body {
+        background: #fff;
+    }
+
+    form {
+        width: 100%;
+        box-shadow: none;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .slider img {
+        height: 200px;
+        object-fit: cover;
+    }
+}
